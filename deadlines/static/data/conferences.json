@@ -46,5 +46,29 @@
     "deadline": "2027-03-01 23:59:59",
     "timezone": "America/Los_Angeles",
     "type": "RO"
-  }
+  },
+  {
+    "id": "bmvc",
+    "name": "BMVC 2027",
+    "link": "https://bmvc2027.bmva.org",
+    "location": "Sheffield, UK",
+    "location_link": "http://maps.google.com/?q=Sheffield, UK",
+    "date_start": "2027-11-25",
+    "date_end": "2027-11-28",
+    "deadline": "2027-05-16 23:59:59",
+    "timezone": "Europe/London",
+    "type": "CV"
+  },
+  {
+    "id": "nips",
+    "name": "NIPS 2027",
+    "link": "https://nips.cc/Conferences/2027",
+    "location": "San Diego, USA",
+    "location_link": "http://maps.google.com/?q=San Diego, USA",
+    "date_start": "2027-12-02",
+    "date_end": "2027-12-07",
+    "deadline": "2027-05-15 23:59:59",
+    "timezone": "Etc/GMT+12",
+    "type": "ML"
+  },
 ]
