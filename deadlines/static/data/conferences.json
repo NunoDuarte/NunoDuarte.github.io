@@ -1,29 +1,5 @@
 [
   {
-    "id": "cvpr",
-    "name": "CVPR 2027",
-    "link": "https://cvpr.thecvf.com/",
-    "location": "Seattle, Washington",
-    "location_link": "http://maps.google.com/?q=Seattle, Washington",
-    "date_start": "2027-06-20",
-    "date_end": "2027-06-25",
-    "deadline": "2026-11-23 23:59:59",
-    "timezone": "Etc/GMT+12",
-    "type": "CV"
-  },
-  {
-    "id": "rss",
-    "name": "RSS 2027",
-    "link": "https://roboticsconference.org/",
-    "location": "Athens, Greece",
-    "location_link": "http://maps.google.com/?q=Athens, Greece",
-    "date_start": "2027-07-6",
-    "date_end": "2027-07-11",
-    "deadline": "2026-12-04 23:59:59",
-    "timezone": "CET",
-    "type": "RO"
-  },
-  {
     "id": "icpr",
     "name": "ICPR 2027",
     "link": "https://icpr2026orgteam.github.io/ICPR2026website/index.html",
